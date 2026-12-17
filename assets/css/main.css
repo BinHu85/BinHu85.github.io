@@ -582,14 +582,20 @@ footer.sticky-bottom {
   display: flex;
   flex-direction: column;
 }
+.publications ol.bibliography li .abbr .venue-badges {
+  position: absolute;
+  top: 3px;
+  left: 16px;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
 .publications ol.bibliography li .abbr abbr {
   display: inline-block;
   background-color: var(--global-theme-color);
   padding-left: 1rem;
   padding-right: 1rem;
-  position: absolute;
-  top: 3px;
-  left: 16px;
 }
 .publications ol.bibliography li .abbr abbr a {
   color: white;
