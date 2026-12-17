@@ -541,14 +541,21 @@ footer.sticky-bottom {
         margin-bottom: 0.5rem;
         display: flex;
         flex-direction: column;
+        // Venue badges sit side by side on the preview's top-left corner.
+        .venue-badges {
+          position: absolute;
+          top: 3px;
+          left: 16px;
+          z-index: 1;
+          display: flex;
+          flex-wrap: wrap;
+          gap: 4px;
+        }
         abbr {
           display: inline-block;
           background-color: var(--global-theme-color);
           padding-left: 1rem;
           padding-right: 1rem;
-          position: absolute;
-          top: 3px;
-          left: 16px;
           a {
             color: white;
             &:hover {
